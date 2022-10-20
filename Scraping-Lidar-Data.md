@@ -62,6 +62,7 @@ which contains the links to the lidar data.
 
 Next steps:
 * ~~Find out if we can request *all* of the data through this API~~ not possible: `The area you have selected is too large to be processed. Please select a smaller area, or do a Full download (if enabled).`
+* ~~Brute force "this.canExtractFull" variable discovered in code.~~ didn't work, API checks user permissions and prevents full data request. we will likely need to write a script to 'scan' the map...
 * Figure out how the datasets are divided/separated
 * Write a script to download each dataset.
 
