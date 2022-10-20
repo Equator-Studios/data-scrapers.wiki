@@ -60,6 +60,11 @@ Which gives us a json file:
 `https://environment.data.gov.uk/arcgis/rest/directories/arcgisjobs/gp/datadownload_gpserver/j45747055b49b498ab5c54b11b68fff44/scratch/results.json`
 which contains the links to the lidar data.
 
+Next steps:
+* Find out if we can request *all* of the data through this API
+* Figure out how the datasets are divided/separated
+* Write a script to download each dataset.
+
 ### Guadalajara v1
 
 * Find the Guadalajara LiDAR data portal using google: https://lidar.guadalajara.gob.mx/
