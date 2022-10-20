@@ -1,4 +1,4 @@
-This wiki page is a work in progress, please update and add to it as needed. This page contains a series of tutorials that demonstrate how to scrape a variety of LiDAR data sources. While we don't require it, we encourage using JavaScript where possible.
+This wiki page is a work in progress, please update and add to it as needed. You can find help in the ["Processing LiDAR data for Equator"](https://discord.com/channels/798304474769784853/1032325983270879352/1032325983270879352) thread in the dev forum on the [Equator Mapping Community Discord server](https://discord.gg/PczvevS4nw)). This page contains a series of tutorials that demonstrate how to scrape a variety of LiDAR data sources. While we don't require it, we encourage using JavaScript where possible.
 
 A "v1" script downloads LiDAR data. At "v2", the script should check if new data exists and replaces/updates the old data.
 
