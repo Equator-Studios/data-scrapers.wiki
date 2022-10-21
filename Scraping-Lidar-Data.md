@@ -107,3 +107,4 @@ Object.entries(words.sources).forEach(obj => {
 console.log(words.sources[0].name);
 ```
 
+### Australia - status: the data provider has offered to provide the data via requestor-pays S3 buckets. we should try and take advantage of this by the end of the year!
