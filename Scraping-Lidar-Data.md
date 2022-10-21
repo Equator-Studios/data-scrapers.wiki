@@ -3,11 +3,18 @@ This wiki page is a work in progress, please update and add to it as needed. You
 A "v1" script downloads LiDAR data. At "v2", the script should check if new data exists and replaces/updates the old data.
 
 ## Basic Process:
+These steps are in a roughly logical order, they can be rearranged or skipped as you see fit.
+
+**Can the data be downloaded easily? Some "geospatial data portals" offer easy 1-click downloads, FTP, or other methods that facilitate bulk downloading.**
+
 **See if anyone has done it. Is there any code on the internet that scrapes this data already? Can we reuse any of it?**
 example: a minecraft project pulls LiDAR DSM tiles for the city of London: https://github.com/cgutteridge/geocraft/blob/master/lib/Elevation/UKDEFRA.pm
 
 **Where does the data come from? Is it more easily available from another data source?**
 example: USGS LiDAR tiles are accessible via the USGS entwine project in a format that we can use as-is: https://usgs.entwine.io/
+
+**Ask for the data. Is there a contact e-mail? Technical support? Phone number? See if you can reach out to the data provider. Explain to them that you are working on a project that requires all of their LiDAR data, and see if there's anything you can do on your end to make the process easier.**
+example: in the past we have launched FTP servers and mailed hard drives to acquire data.
 
 **Can we find an index containing all of the tiles/links?**
 example: The Guadalajara LiDAR portal keeps all of the tiles in a simple to use json: https://lidar.guadalajara.gob.mx/pointclouds/index/sources.json
