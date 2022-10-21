@@ -24,7 +24,8 @@ example: The Guadalajara LiDAR portal keeps all of the tiles in a simple to use 
 **If not, can we write a basic automation script to manipulate the API/portal into providing all of the tiles over time?**
 
 
-### London
+### London - status: it appears that the API will allow us to request data in chunks. We should reach out to the data provider (Defra?) to see if they can give us a "full download" account on their portal. Alternatively, we can write a script to chunk the country into a grid and request the data in batches.
+
 The London LiDAR data is hosted at https://environment.data.gov.uk/dataset/094d4ec8-4c21-4aa6-817f-b7e45843c5e0
 There appears to be a WMS layer, pulling it into QGIS lets us query tiles and retrieve file names:
 `TF6012nw_P_12533_20220205_20220205.laz	TF6012nw	05/02/2022	05/02/2022	7203337	0	Yes	0	Yes	GPS ABSOLUTE TIME	OSTN'15	OSGM'15	.\LAZ_Point_Archive\P_12500_12999\P_12533\TF6012nw_P_12533_20220205_20220205.laz	2022	230461	Polygon	249990.0001	1999.96	01/09/2022	Yes	P_12533`
@@ -73,7 +74,7 @@ Next steps:
 * Figure out how the datasets are divided/separated
 * Write a script to download each dataset.
 
-### Guadalajara v1
+### Guadalajara v1 - current status: data has been downloaded, processed, and added to the database.
 
 * Find the Guadalajara LiDAR data portal using google: https://lidar.guadalajara.gob.mx/
 * Open Chrome developer tools, and observe the network tab while reloading the page.
